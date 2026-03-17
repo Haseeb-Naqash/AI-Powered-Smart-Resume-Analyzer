@@ -1,0 +1,51 @@
+JOHN ANDERSON
+San Francisco, CA | (555) 123-4567 | john.anderson@email.com
+LinkedIn: linkedin.com/in/johnanderson | GitHub: github.com/johnanderson
+
+PROFESSIONAL SUMMARY
+Senior Software Engineer with 5+ years of experience in full-stack development. 
+Proficient in Python, JavaScript, and cloud technologies. Proven track record 
+of delivering scalable web applications and leading cross-functional teams.
+
+TECHNICAL SKILLS
+Programming Languages: Python, Java, JavaScript, TypeScript, SQL
+Web Technologies: React, Django, Flask, Node.js, HTML, CSS, REST API
+Databases: PostgreSQL, MySQL, MongoDB, Redis
+Cloud & DevOps: AWS, Docker, Kubernetes, Git, CI/CD, Jenkins
+Tools & Practices: Agile, Scrum, Linux, Bash, Testing, TDD
+
+PROFESSIONAL EXPERIENCE
+
+Senior Software Engineer | Tech Solutions Inc. | 2021 - Present
+• Led development of microservices architecture serving 1M+ daily users
+• Implemented CI/CD pipelines reducing deployment time by 60%
+• Mentored junior developers and conducted code reviews
+• Technologies: Python, Django, AWS, Docker, PostgreSQL
+
+Software Engineer | Digital Innovations LLC | 2019 - 2021
+• Developed RESTful APIs using Flask and FastAPI
+• Built responsive web applications with React and TypeScript
+• Optimized database queries improving performance by 40%
+• Technologies: Python, Flask, React, PostgreSQL, Redis
+
+Junior Developer | StartUp Tech | 2018 - 2019
+• Created web scrapers and data processing pipelines
+• Automated testing procedures using pytest and Selenium
+• Collaborated with design team on UI/UX improvements
+• Technologies: Python, JavaScript, MongoDB, Git
+
+EDUCATION
+
+Bachelor of Science in Computer Science
+University of California, Berkeley | 2014 - 2018
+GPA: 3.8/4.0
+
+CERTIFICATIONS
+• AWS Certified Solutions Architect - Associate (2022)
+• Certified Kubernetes Administrator (2021)
+• Professional Scrum Master I (2020)
+
+PROJECTS
+• Open Source Contributor - Major Python web framework
+• Built ML-powered chatbot using TensorFlow and NLP
+• Created popular VS Code extension with 10K+ downloads
